@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Conda / env
+.conda/
+.env/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Outputs (optional: comment these out if you WANT to upload images)
+outputs/*.png
+outputs/*.csv
